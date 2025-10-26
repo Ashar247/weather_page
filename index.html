@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="style.css" rel="stylesheet" />
+        <title>weather page</title>
+    </head>
+    <body>
+        <main>
+            <section id="weather-wrapper">
+                <div>
+                <h1>weather-search</h1>
+                <input
+                    type="text"
+                    id="city-input"
+                    placeholder="Search by city"
+                    />
+                <input
+                    id="submit"
+                    type="submit"
+                    onclick="fetchWeather()"
+                    value="search"
+                />
+                </div>
+                <div id="weather-data" style="display: none;"  ></div>
+                </section>
+        </main>
+    <script src="script.js"></script>
+    </body>
+</html>
